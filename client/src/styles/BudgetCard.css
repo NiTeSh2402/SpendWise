@@ -1,0 +1,252 @@
+
+
+.budget-card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #eceef3;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(25, 30, 60, 0.04);
+    margin-bottom: 26px;
+}
+
+/* Header */
+.budget-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 27px;
+}
+
+.budget-header h2 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #202438;
+    margin: 0 0 7px;
+}
+
+.budget-header p {
+    color: #85899a;
+    font-size: 13px;
+    margin: 0;
+}
+
+.budget-header span {
+    background: #f0edff;
+    color: #6c5ce7;
+    padding: 9px 14px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+/* Budget input */
+
+.budget-input-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.budget-input-section label {
+    width: 100%;
+    font-size: 13px;
+    font-weight: 600;
+    color: #44495a;
+}
+
+.budget-input-section input {
+    flex: 1;
+    min-width: 180px;
+    padding: 12px 14px;
+    border: 1px solid #e4e5ed;
+    border-radius: 9px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #202438;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.budget-input-section input:focus {
+    border-color: #6c5ce7;
+    box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.09);
+}
+
+.budget-input-section button {
+    padding: 12px 20px;
+    background: #6c5ce7;
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+.budget-input-section button:hover {
+    background: #5946d2;
+    transform: translateY(-1px);
+}
+
+/* Budget summary */
+
+.budget-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 26px;
+}
+
+.budget-summary > div {
+    background: #f8f9fc;
+    border: 1px solid #f0f1f5;
+    padding: 18px;
+    border-radius: 12px;
+    min-width: 0;
+}
+
+.budget-summary p {
+    color: #85899a;
+    font-size: 12px;
+    font-weight: 550;
+    margin: 0 0 10px;
+}
+
+.budget-summary h3 {
+    color: #202438;
+    font-size: clamp(17px, 2vw, 21px);
+    font-weight: 750;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Progress section */
+
+.budget-progress-section {
+    margin-bottom: 17px;
+}
+
+.progress-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 11px;
+    color: #555a6b;
+    font-size: 13px;
+}
+
+.progress-label strong {
+    color: #202438;
+    font-size: 13px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 11px;
+    background: #eeeff4;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #16a36a;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.progress-fill.warning {
+    background: #f0a12b;
+}
+
+.progress-fill.exceeded {
+    background: #e65353;
+}
+
+/* Status messages */
+
+.budget-success,
+.budget-warning,
+.budget-danger {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 14px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 550;
+    margin: 15px 0 0;
+}
+
+.budget-success {
+    color: #168455;
+    background: #eaf8f0;
+}
+
+.budget-warning {
+    color: #a66a0b;
+    background: #fff7e8;
+}
+
+.budget-danger {
+    color: #d64545;
+    background: #fff0f0;
+}
+
+/* General messages */
+
+.budget-message {
+    font-size: 13px;
+    color: #555a6b;
+    margin: 14px 0 0;
+    line-height: 1.5;
+}
+
+/* Loading */
+
+.budget-card > p {
+    color: #85899a;
+    font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .budget-card {
+        padding: 20px;
+    }
+
+    .budget-summary {
+        grid-template-columns: 1fr;
+        gap: 11px;
+    }
+
+    .budget-summary > div {
+        padding: 15px;
+    }
+
+    .budget-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .budget-input-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .budget-input-section input {
+        width: 100%;
+    }
+
+    .budget-input-section button {
+        width: 100%;
+    }
+}
