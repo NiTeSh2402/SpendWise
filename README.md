@@ -245,21 +245,6 @@ logging in again.
 * \[ ] Test the deployed frontend with the deployed backend while local
 development servers are stopped.
 
-## Screenshots and Demonstration
-
-Add screenshots to a `screenshots/` folder and update these paths:
-
-Screen                   Suggested file
-
-\---
-
-Login / Register         `screenshots/auth.png`
-Dashboard                `screenshots/dashboard.png`
-Add / Edit Transaction   `screenshots/transaction-form.png`
-Monthly Budget           `screenshots/budget.png`
-
-* **Live demonstration:** https://spendwise-frontend-b033.onrender.com
-
 ##### \## AI Development Experience – Code0
 
 ##### 
